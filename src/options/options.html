@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkGuardian — Pengaturan</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1><span aria-hidden="true">🛡️</span> LinkGuardian <span class="subtitle">Pengaturan</span></h1>
+    </header>
+
+    <main>
+      <section class="card">
+        <div class="row">
+          <div>
+            <h2>Perlindungan</h2>
+            <p class="muted">Nyalakan / matikan ekstensi secara global.</p>
+          </div>
+          <label class="switch" title="Aktifkan / nonaktifkan perlindungan">
+            <input type="checkbox" id="enabled" checked />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div class="row">
+          <div>
+            <h2>Total Ancaman Diblokir</h2>
+            <p class="muted">Akumulasi sejak ekstensi dipasang.</p>
+          </div>
+          <span class="badge-count" id="total-blocked">0</span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Allowlist Situs</h2>
+        <p class="muted">
+          Ekstensi tidak aktif di situs berikut (nonaktif per situs). Ikon toolbar akan berubah abu-abu
+          saat kamu membuka situs yang di-allowlist.
+        </p>
+
+        <div class="add-row">
+          <input
+            type="text"
+            id="new-site"
+            placeholder="contoh: example.com"
+            spellcheck="false"
+            autocomplete="off"
+          />
+          <button id="add-site" class="btn">Tambah</button>
+        </div>
+
+        <ul id="allowlist" class="allowlist"></ul>
+        <p id="empty-note" class="muted empty">Belum ada situs di allowlist.</p>
+      </section>
+
+      <section class="card">
+        <h2>Filter Kustom</h2>
+        <p class="muted">
+          Domain / kata kunci tambahan yang dianggap iklan. Masukkan nama domain (misal
+          <code>popads.net</code>), URL lengkap, atau kata kunci longgar (misal
+          <code>adserver</code>). Elemen yang cocok akan di-blur atau disembunyikan.
+        </p>
+
+        <div class="add-row">
+          <input
+            type="text"
+            id="new-filter"
+            placeholder="contoh: popads.net atau adserver"
+            spellcheck="false"
+            autocomplete="off"
+          />
+          <button id="add-filter" class="btn">Tambah</button>
+        </div>
+
+        <ul id="custom-filters" class="allowlist"></ul>
+        <p id="filters-empty-note" class="muted empty">Belum ada filter kustom.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Perubahan tersimpan otomatis.</p>
+    </footer>
+
+    <script src="options.js"></script>
+  </body>
+</html>

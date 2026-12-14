@@ -1,0 +1,28 @@
+# --- LinkGuardian: .gitignore ---------------------------------------------
+# Sensitive / local files (per Nerra.id Agentic Framework — must never be committed)
+.env
+credentials.json
+token.json
+
+# Temporary / disposable data
+.tmp/
+tmp/
+*.tmp
+
+# Python (icon generator & packaging scripts)
+__pycache__/
+*.pyc
+*.pyo
+
+# Build / packaging output
+dist/
+*.zip
+
+# Browser extension metadata / OS noise
+_metadata/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (in case tooling is added later)
+node_modules/

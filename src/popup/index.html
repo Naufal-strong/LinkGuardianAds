@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LinkGuardian</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">🛡</span>
+        <div class="brand-text">
+          <h1>LinkGuardian</h1>
+          <p class="version">Perlindungan aktif</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="open-options" class="icon-btn" title="Pengaturan">⚙️</button>
+        <label class="switch" title="Aktifkan / nonaktifkan perlindungan">
+          <input type="checkbox" id="toggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+    </header>
+
+    <section class="status">
+      <div class="status-dot" id="status-dot"></div>
+      <span id="status-text">Memuat…</span>
+    </section>
+
+    <section class="site">
+      <div class="site-info">
+        <span class="site-icon" aria-hidden="true">●</span>
+        <span class="site-host" id="site-host">—</span>
+      </div>
+      <button id="toggle-site" class="btn btn-outline btn-small" disabled>
+        ⏸ Nonaktifkan di situs ini
+      </button>
+    </section>
+
+    <section class="stats">
+      <div class="stat stat-total">
+        <span class="stat-value" id="total-blocked">0</span>
+        <span class="stat-label">Ancaman Diblokir (total)</span>
+      </div>
+      <div class="stat-row">
+        <div class="stat">
+          <span class="stat-value" id="page-popups">0</span>
+          <span class="stat-label">Pop-up halaman ini</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="page-ads">0</span>
+          <span class="stat-label">Iklan / tombol palsu</span>
+        </div>
+      </div>
+      <div class="stat-row">
+        <div class="stat">
+          <span class="stat-value" id="page-traps">0</span>
+          <span class="stat-label">Click-trap dihapus</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="page-links">0</span>
+          <span class="stat-label">Link didekode</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="rescan" class="btn">🔍 Pindai Ulang Halaman</button>
+      <button id="report" class="btn btn-outline">🚩 Laporkan Situs Safelink</button>
+    </section>
+
+    <footer class="footer">
+      <p>LinkGuardian bekerja di latar belakang. Tetap waspada saat mengunduh.</p>
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
